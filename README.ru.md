@@ -20,6 +20,8 @@
 
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-izzzzzi-codewiki-mcp-f4370cb1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-izzzzzi-codewiki-mcp-f4370cb1)
+
 ---
 
 ## 📖 Обзор
